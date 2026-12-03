@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "extensions": [
+    {
+      "id": "caesar",
+      "name": "Caesar",
+      "author": "h-scope",
+      "description": "Caesar-shifts everything you say in chat. Open its window to choose the shift or switch it off.",
+      "version": "1.1.0",
+      "homepage": "https://github.com/h-scope/hscope/tree/main/extensions/caesar",
+      "repo": "h-scope/hscope",
+      "commit": "d1071a25721a72f74dce627c1fc667d21f9c6a7e",
+      "root": "extensions/caesar",
+      "files": [
+        {
+          "path": "extensions/caesar/caesar.py",
+          "sha256": "3e53f3634b5e425a3f36f853509adf6173bc357500a1a276b3774fa01c82c16c"
+        }
+      ],
+      "entry": "caesar.py",
+      "requirements": [
+        "g-python==0.1.6"
+      ]
+    }
+  ]
+}
