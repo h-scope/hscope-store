@@ -27,15 +27,15 @@
       "name": "Translator",
       "author": "h-scope",
       "description": "Shows chat in other languages in English, and can translate what you say into a language you pick. Each can be switched on or off. Chat text is sent to Google Translate.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "homepage": "https://github.com/h-scope/hscope/tree/main/extensions/translator",
       "repo": "h-scope/hscope",
-      "commit": "f0c4be4f1624c72d33c712d4da81535d1b8753c4",
+      "commit": "f5b71970a17945f38b910ce866bd76a900824d26",
       "root": "extensions/translator",
       "files": [
         {
           "path": "extensions/translator/translator.py",
-          "sha256": "863a418224023498a3bc58ce7d8f89c624282207c150607bc9680b459cb11d66"
+          "sha256": "264e8ff0a173590857d7f843519aa088dd1ec8870410bf65bd5834e67d0a4608"
         }
       ],
       "entry": "translator.py",
